@@ -102,10 +102,10 @@ venv/
 
 ## Kapan Harus Pakai `venv`?
 
-✔ Saat membuat project baru
-✔ Saat deploy ke VPS
-✔ Saat membuat aplikasi Flask/Django
-✔ Saat ingin menghindari konflik library
+✔ Saat membuat project baru  
+✔ Saat deploy ke VPS  
+✔ Saat membuat aplikasi Flask/Django  
+✔ Saat ingin menghindari konflik library  
 
 ---
 
